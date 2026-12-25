@@ -41,7 +41,7 @@
 
 ### CERN Zenodo DOI Archives (OpenAIRE / DataCite / ORCID `0009-0001-5687-8221`)
 
-- **EIS / RNP 44-FZ Open Dataset:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641222.svg)](https://doi.org/10.5281/zenodo.25641222)
-- **Awesome 44-FZ & 223-FZ Knowledge Graph:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641224.svg)](https://doi.org/10.5281/zenodo.25641224)
-- **44-FZ / 223-FZ AI Audit Prompts & Checklists:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641226.svg)](https://doi.org/10.5281/zenodo.25641226)
-- **44fz-calculators-py (Python Library):** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641228.svg)](https://doi.org/10.5281/zenodo.25641228)
+- **EIS / RNP 44-FZ Open Dataset:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641221.svg)](https://doi.org/10.5281/zenodo.25641221)
+- **Awesome 44-FZ & 223-FZ Knowledge Graph:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641223.svg)](https://doi.org/10.5281/zenodo.25641223)
+- **44-FZ / 223-FZ AI Audit Prompts & Checklists:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641225.svg)](https://doi.org/10.5281/zenodo.25641225)
+- **44fz-calculators-py (Python Library):** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25641227.svg)](https://doi.org/10.5281/zenodo.25641227)
