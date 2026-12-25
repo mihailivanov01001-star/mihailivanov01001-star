@@ -18,6 +18,8 @@
 - 📊 **[tenderopora-eis-rnp-dataset](https://github.com/mihailivanov01001-star/tenderopora-eis-rnp-dataset)** — Открытые верифицированные CSV-таблицы ЕИС и РНП ФАС России (2023–2026): **54 190 записей РНП**, **2 468 карточек оснований** (медиана срока — 733 дня, 84,7 % — односторонний отказ заказчика), **719 протоколов закупок по 23 регионам РФ** (40,5 % несостоявшихся торгов). Скрипт проверки на Python + `CITATION.cff` + лицензия CC-BY-4.0.
 - 🧮 **[44fz-calculators-py](https://github.com/mihailivanov01001-star/44fz-calculators-py)** — Pure-Python библиотека расчётов по 44-ФЗ (`Decimal`): пени 1/300 ключевой ставки ЦБ (ч. 5, 7 ст. 34), ОИК + антидемпинг ×1,5 (ст. 37, 96), списание неустойки по ПП РФ № 783, точка безубыточности и рентабельность тендера.
 
+- 🧠 **[44fz-tz-audit-prompts-and-checklists](https://github.com/mihailivanov01001-star/44fz-tz-audit-prompts-and-checklists)** — Открытые системные промпты и 15-пунктовый чек-лист проверки ТЗ, нацрежима ПП № 1875 и госконтрактов по 44-ФЗ в **DeepSeek, Qwen, Алисе (YandexGPT) и ChatGPT**.
+
 ---
 
 ## Научные публикации и регалии / Academic & Expert Credentials
